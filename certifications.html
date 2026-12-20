@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nya Williams's professional certifications and digital credentials in marketing, creative strategy, AI, and data visualization.">
+  <title>Certifications | Nya Williams</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .certifications-page { padding-bottom: 64px; }
+    .cert-intro { padding: 52px 0 30px; border-bottom: 1px solid var(--rule, #d6d6ca); }
+    .cert-intro h1 { font-size: clamp(2.8rem, 6.8vw, 5.7rem); margin: 16px 0 20px; overflow-wrap: anywhere; }
+    .cert-intro .description { max-width: 680px; }
+    .cert-section { padding: 36px 0 0; }
+    .cert-section h2 { font-size: clamp(1.8rem, 3.5vw, 2.7rem); margin-bottom: 22px; }
+    .cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .cert-grid.cert-grid-pdfs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cert-card {
+      display: flex; flex-direction: column; min-width: 0;
+      color: inherit; border: 1px solid var(--rule, #d6d6ca);
+      padding: 20px; transition: border-color .2s ease, background .2s ease;
+    }
+    .cert-card:hover { border-color: var(--olive, #626b50); background: #eeece5; }
+    .cert-card:focus-visible, .cert-nav a:focus-visible { outline: 2px solid var(--olive, #626b50); outline-offset: 4px; }
+    .cert-badge { display: block; width: 100%; max-width: 240px; height: auto; aspect-ratio: 1; object-fit: contain; margin: 0 auto 16px; }
+    .cert-document { display: block; width: 100%; height: auto; aspect-ratio: 1.4142; object-fit: contain; margin: 0 auto 16px; }
+    .cert-card h3 { font-size: 1.1rem; line-height: 1.28; margin-bottom: 5px; }
+    .cert-card p { font-size: .9rem; color: var(--muted, #55584f); }
+    .cert-card .cert-action { color: var(--olive, #626b50); margin-top: auto; padding-top: 14px; font-size: .82rem; font-weight: 650; }
+    .cert-context { border-top: 1px solid var(--rule, #d6d6ca); padding-top: 24px; margin-top: 36px; font-size: .86rem; color: var(--muted, #55584f); }
+    .cert-nav a[aria-current="page"] { color: var(--olive, #626b50); }
+    @media (max-width: 780px) {
+      .cert-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+      .cert-nav { gap: 16px; flex-wrap: wrap; justify-content: end; }
+    }
+    @media (max-width: 520px) {
+      .cert-grid, .cert-grid.cert-grid-pdfs { grid-template-columns: 1fr; }
+      .cert-intro { padding-top: 32px; }
+      .cert-section { padding-top: 28px; }
+      .cert-card { padding: 18px; }
+      .cert-badge { max-width: 200px; }
+      .cert-nav { gap: 10px 14px; font-size: .82rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="logo" href="index.html">NW<span>.</span></a>
+      <nav class="cert-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#work">Selected work</a>
+        <a href="certifications.html" aria-current="page">Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell certifications-page">
+    <section class="cert-intro">
+      <a class="back" href="index.html">← Back to portfolio</a>
+      <h1>Professional <em>certifications.</em></h1>
+      <p class="description">Training in digital marketing, creative strategy, technology, and cross-cultural collaboration.</p>
+    </section>
+
+    <section class="cert-section" aria-labelledby="gca-heading">
+      <h2 id="gca-heading">The Global Career <em>Accelerator.</em></h2>
+      <div class="cert-grid">
+        <a class="cert-card" href="images/cert-ecommerce-marketing.png" target="_blank" rel="noopener">
+          <img class="cert-badge" src="images/cert-ecommerce-marketing.png" alt="Global Career Accelerator Ecommerce Marketing badge" width="400" height="400">
+          <h3>Ecommerce Marketing</h3>
+          <p>Online store creation and optimization with Shopify</p>
+          <p class="cert-action">View badge ↗</p>
+        </a>
+        <a class="cert-card" href="images/cert-ux-ui-prototyping.png" target="_blank" rel="noopener">
+          <img class="cert-badge" src="images/cert-ux-ui-prototyping.png" alt="Global Career Accelerator UX/UI and Prototyping badge" width="400" height="400">
+          <h3>UX/UI &amp; Prototyping</h3>
+          <p>Consumer tool prototypes with L’Oréal</p>
+          <p class="cert-action">View badge ↗</p>
+        </a>
+        <a class="cert-card" href="images/cert-data-visualization.png" target="_blank" rel="noopener">
+          <img class="cert-badge" src="images/cert-data-visualization.png" alt="Global Career Accelerator Data Visualization badge" width="400" height="400">
+          <h3>Data Visualization</h3>
+          <p>Visualizing sustainability impact with Intel</p>
+          <p class="cert-action">View badge ↗</p>
+        </a>
+        <a class="cert-card" href="images/cert-ai-professional-skills.png" target="_blank" rel="noopener">
+          <img class="cert-badge" src="images/cert-ai-professional-skills.png" alt="Global Career Accelerator AI Professional Skills badge" width="400" height="400">
+          <h3>AI Professional Skills</h3>
+          <p>Applying AI to real-world projects with OpenAI</p>
+          <p class="cert-action">View badge ↗</p>
+        </a>
+        <a class="cert-card" href="images/cert-intercultural-skills.png" target="_blank" rel="noopener">
+          <img class="cert-badge" src="images/cert-intercultural-skills.png" alt="Global Career Accelerator Intercultural Skills badge" width="400" height="400">
+          <h3>Intercultural Skills</h3>
+          <p>Global team collaboration with UNESCO</p>
+          <p class="cert-action">View badge ↗</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="cert-section" aria-labelledby="semrush-heading">
+      <h2 id="semrush-heading">Semrush <em>Academy.</em></h2>
+      <div class="cert-grid cert-grid-pdfs">
+        <a class="cert-card" href="images/cert-semrush-in-house.png" target="_blank" rel="noopener">
+          <img class="cert-document" src="images/cert-semrush-in-house.png" alt="Semrush Academy certificate awarded to Nya Williams for Getting Started with Semrush for In-House Marketers">
+          <h3>Getting Started with Semrush for In-House Marketers</h3>
+          <p>Valid through July 7, 2027</p>
+          <p class="cert-action">View certificate ↗</p>
+        </a>
+        <a class="cert-card" href="images/cert-semrush-seo-essentials.png" target="_blank" rel="noopener">
+          <img class="cert-document" src="images/cert-semrush-seo-essentials.png" alt="Semrush Academy certificate awarded to Nya Williams for SEO Essentials with Semrush">
+          <h3>SEO Essentials with Semrush</h3>
+          <p>Course completed · Certificate expired August 30, 2026</p>
+          <p class="cert-action">View certificate ↗</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>© Nya Williams</span>
+    <span>Marketing Portfolio</span>
+  </footer>
+</body>
+</html>
