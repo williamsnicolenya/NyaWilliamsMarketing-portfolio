@@ -340,3 +340,136 @@ figcaption a {
     justify-self: start;
   }
 }
+/* Profile layout */
+
+.intro.profile-intro,
+.intro:has(.profile-photo) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 0;
+}
+
+.profile-photo {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 360px;
+}
+
+.profile-photo img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Social media buttons */
+
+.contact-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.contact-icons .contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #626b50;
+  border-radius: 50%;
+  color: #626b50;
+  background: transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.contact-icons .contact-icon:hover {
+  background: #626b50;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.contact-icon strong {
+  font-family: Arial, sans-serif;
+  font-size: 23px;
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Expandable contact menu */
+
+.contact-menu {
+  position: relative;
+}
+
+.contact-menu summary {
+  list-style: none;
+}
+
+.contact-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.contact-popup {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 0;
+  width: 285px;
+  max-width: calc(100vw - 40px);
+  padding: 22px;
+  background: #f5f3ee;
+  border: 1px solid #d6d6ca;
+  border-radius: 6px;
+  box-shadow: 0 8px 25px #00000012;
+  z-index: 100;
+}
+
+.contact-popup a {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #626b50;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile layout */
+
+@media (max-width: 850px) {
+  .intro.profile-intro,
+  .intro:has(.profile-photo) {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 35px 0;
+  }
+
+  .profile-photo {
+    max-width: 320px;
+    justify-self: center;
+  }
+
+  .profile-photo img {
+    max-width: 260px;
+  }
+
+  .contact-popup {
+    left: 0;
+    right: auto;
+    top: calc(100% + 12px);
+  }
+}
