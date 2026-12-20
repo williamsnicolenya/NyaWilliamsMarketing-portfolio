@@ -301,3 +301,42 @@ figcaption a {
     padding: 38px 0 55px;
   }
 }
+
+/* Homepage Portrait */
+
+.profile-intro {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+  gap: 40px;
+  padding: 65px 0;
+}
+
+.profile-intro h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 220px;
+  justify-self: end;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+@media (max-width: 720px) {
+  .profile-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .profile-photo {
+    max-width: 180px;
+    justify-self: start;
+  }
+}
