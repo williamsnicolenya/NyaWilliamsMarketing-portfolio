@@ -473,3 +473,36 @@ figcaption a {
     top: calc(100% + 12px);
   }
 }
+/* Featured certification badges */
+
+.featured-credentials {
+  text-align: center;
+  padding: 0 0 28px;
+}
+
+.featured-credentials-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--olive);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.featured-badges {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.featured-badges img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.featured-badges img:hover {
+  transform: translateY(-4px) scale(1.08);
+}
