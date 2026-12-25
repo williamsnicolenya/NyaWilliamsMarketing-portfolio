@@ -7,27 +7,34 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-   .about-intro {
+html {
+  overflow-x: clip;
+}
+
+.about-intro {
   padding: 55px 0;
   border-bottom: 1px solid #d6d6ca;
   position: relative;
   isolation: isolate;
 }
+
 .about-intro::before {
   content: "";
   position: absolute;
-  inset: 0;
-  background: url("images/powwow-background.webp")
-              right center / cover no-repeat;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+
+  background-image: url("images/powwow-background.webp");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
   opacity: 0.20;
   z-index: -1;
   pointer-events: none;
-}
-
-@media (min-width: 1280px) {
-  .about-intro::before {
-    right: -60px;
-  }
 }
     .about-intro h1 {
       font-size: clamp(3rem, 7vw, 6rem);
@@ -161,6 +168,28 @@
   .honor-letters {
     justify-self: center;
     max-width: 300px;
+  }
+}
+/* Balanced Honors Layout */
+
+.honor-card.gilman-card {
+  align-items: center;
+  padding: 10px 0 24px;
+  gap: 36px;
+}
+
+.honor-card.gilman-card .honor-letters {
+  transform: none;
+}
+
+.honor-card.gilman-card + .honor-card {
+  padding: 36px 0 34px;
+}
+
+@media (max-width: 720px) {
+  .honor-card.gilman-card {
+    gap: 20px;
+    padding: 16px 0 24px;
   }
 }
   </style>
