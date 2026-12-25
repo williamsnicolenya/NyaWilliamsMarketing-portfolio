@@ -539,6 +539,13 @@ filter: saturate(1.4);
   z-index: -1;
   pointer-events: none;
 }
+/* Mobile Calligraphy Position */
+
+@media (max-width: 720px) {
+  .profile-intro::after {
+    background-position: center 40px;
+  }
+}
 /* Bottom Left Contact Icons */
 
 .intro.profile-intro {
