@@ -99,22 +99,53 @@
        }
 
     .honor-card.gilman-card {
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  align-items: center;
+  gap: 40px;
+}
 
-    .honor-letters {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: start;
-      gap: 16px;
-      width: 100%;
-      max-width: 360px;
-    }
+.honor-letters {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 360px;
+  justify-self: end;
+}
 
-    .honor-letters span {
-      display: none;
-    }
+.honor-letters .honor-letter {
+  flex: 0 0 calc(50% + 6px);
+  position: relative;
+}
+
+.honor-letters .honor-letter:nth-child(2) {
+  margin-left: -12px;
+  margin-top: 22px;
+  z-index: 1;
+}
+
+.honor-letters img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.honor-letters span {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .honor-card.gilman-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .honor-letters {
+    justify-self: center;
+    max-width: 300px;
+  }
+}
   </style>
 </head>
 
