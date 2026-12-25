@@ -506,3 +506,21 @@ figcaption a {
 .featured-badges img:hover {
   transform: translateY(-4px) scale(1.08);
 }
+/* Snakeskin Landing Page Background */
+
+.profile-intro {
+  position: relative;
+  isolation: isolate;
+}
+
+.profile-intro::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc((100% - 100vw) / 2);
+  background-image: url("images/snakeskin-texture.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.15;
+  z-index: -1;
+  pointer-events: none;
+}
