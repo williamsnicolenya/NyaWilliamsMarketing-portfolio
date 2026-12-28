@@ -599,3 +599,30 @@ filter: saturate(1.4);
     justify-self: center;
   }
 }
+/* White Lace Portrait Frame */
+
+.lace-portrait {
+  position: relative;
+  grid-area: portrait;
+  justify-self: end;
+  width: 100%;
+  max-width: 300px;
+}
+
+.lace-portrait::after {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  background-image: url("images/white-lace-frame.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  opacity: 0.95;
+}
+
+@media (max-width: 850px) {
+  .lace-portrait {
+    max-width: 260px;
+    justify-self: center;
+  }
+}
